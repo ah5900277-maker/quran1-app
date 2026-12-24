@@ -1,1 +1,20 @@
-{"name":"القرآن الكريم مع التفسير","short_name":"القرآن والتفسير","start_url":"./","display":"standalone","dir":"rtl","lang":"ar","background_color":"#17324d","theme_color":"#17324d","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
+{
+  "name": "القرآن الكريم والأذان والتفسير",
+  "short_name": "القرآن والأذان",
+  "description": "تطبيق شامل للقرآن الكريم مع التفسير بجانبه، مواقيت الصلاة الدقيقة حسب الموقع المحلي والأذان بدون إنترنت، بوصلة القبلة، أذكار الصباح والمساء، وحلقة التسبيح.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#06221f",
+  "theme_color": "#0b3b36",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
