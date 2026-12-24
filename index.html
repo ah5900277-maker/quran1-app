@@ -914,10 +914,149 @@
       text-align: center;
     }
     .toast.show { display: block; }
+
+    /* ================= PWA INSTALL BANNER ================= */
+    .install-bar {
+      background: linear-gradient(90deg, #b8861e 0%, #e5c158 50%, #c8972c 100%);
+      color: #06221f;
+      padding: 5px 9px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      flex-shrink: 0;
+      border-bottom: 1.5px solid #06221f;
+      z-index: 30;
+    }
+    .install-bar.hidden { display: none; }
+    .install-bar-text {
+      font-size: 0.78rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .install-now-btn {
+      background: #06221f;
+      color: #f3d478;
+      border: 1.5px solid #06221f;
+      border-radius: 16px;
+      padding: 4px 12px;
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.22);
+    }
+    .install-now-btn:active { transform: scale(0.95); }
+    .install-close-btn {
+      background: rgba(6,34,31,0.16);
+      color: #06221f;
+      border: none;
+      border-radius: 50%;
+      width: 22px;
+      height: 22px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ================= BEAUTIFUL COLORED QURAN PAGE THEMES ================= */
+    .quran-pane {
+      background: linear-gradient(180deg, #fffdf4 0%, #fbf1d4 100%);
+      border: 2px solid #c99d38;
+      box-shadow: inset 0 0 0 3px rgba(201,157,56,0.22), 0 3px 10px rgba(0,0,0,0.28);
+    }
+    .quran-pane .pane-head {
+      background: linear-gradient(90deg, #0f5248, #197466, #0f5248);
+      color: #fce7a2;
+      border-bottom: 2px solid #d5ad4b;
+    }
+    .quran-pane .surah-banner {
+      background: linear-gradient(90deg, #0d4b42 0%, #176c5f 50%, #0d4b42 100%);
+      border: 2px solid #e0b951;
+      color: #fde9a9;
+      box-shadow: 0 2px 6px rgba(13,75,66,0.25);
+      letter-spacing: 0.3px;
+    }
+    .quran-pane .ayah-num {
+      color: #0f6b5c;
+      background: rgba(229, 193, 88, 0.25);
+      border-radius: 8px;
+      padding: 0 3px;
+    }
+
+    /* Theme 1: Emerald Soft */
+    .quran-pane.q-theme-1 {
+      background: linear-gradient(180deg, #f2fbf7 0%, #e1f5ec 100%);
+      border-color: #1e826c;
+      box-shadow: inset 0 0 0 3px rgba(30,130,108,0.18);
+    }
+    .quran-pane.q-theme-1 .pane-head { background: linear-gradient(90deg, #136352, #1d8771); color: #fff; }
+    .quran-pane.q-theme-1 .surah-banner { background: linear-gradient(90deg, #136352, #22997f, #136352); border-color: #86efac; color: #fff; }
+    .quran-pane.q-theme-1 .ayah-num { color: #0e6251; background: rgba(16,185,129,0.16); }
+
+    /* Theme 2: Royal Blue */
+    .quran-pane.q-theme-2 {
+      background: linear-gradient(180deg, #f5f9ff 0%, #e6f0ff 100%);
+      border-color: #2563eb;
+      box-shadow: inset 0 0 0 3px rgba(37,99,235,0.15);
+    }
+    .quran-pane.q-theme-2 .pane-head { background: linear-gradient(90deg, #1e3a8a, #2563eb); color: #fef08a; }
+    .quran-pane.q-theme-2 .surah-banner { background: linear-gradient(90deg, #1e3a8a, #3b82f6, #1e3a8a); border-color: #93c5fd; color: #fff; }
+    .quran-pane.q-theme-2 .ayah-num { color: #1d4ed8; background: rgba(59,130,246,0.16); }
+
+    /* Theme 3: Rose Gold / Warm Ivory */
+    .quran-pane.q-theme-3 {
+      background: linear-gradient(180deg, #fff8f6 0%, #fcebe6 100%);
+      border-color: #c2594a;
+      box-shadow: inset 0 0 0 3px rgba(194,89,74,0.16);
+    }
+    .quran-pane.q-theme-3 .pane-head { background: linear-gradient(90deg, #882c24, #b84237); color: #fde68a; }
+    .quran-pane.q-theme-3 .surah-banner { background: linear-gradient(90deg, #882c24, #c2594a, #882c24); border-color: #fca5a5; color: #fff; }
+    .quran-pane.q-theme-3 .ayah-num { color: #991b1b; background: rgba(239,68,68,0.12); }
+
+    /* Theme 4: Night Mode */
+    .quran-pane.q-theme-4 {
+      background: linear-gradient(180deg, #102522 0%, #091816 100%);
+      border-color: #b99335;
+      color: #f3f7f5;
+    }
+    .quran-pane.q-theme-4 .quran-text { color: #eef5f2; }
+    .quran-pane.q-theme-4 .basmala { color: #f3d478; }
+    .quran-pane.q-theme-4 .ayah-span.active-ayah { background: rgba(229,193,88,0.32); color: #fff; }
+    .quran-pane.q-theme-4 .ayah-num { color: #f3d478; background: rgba(229,193,88,0.18); }
+
   </style>
 </head>
 <body>
 <div id="app">
+
+  <!-- PWA INSTALL APP BANNER -->
+  <div id="installBar" class="install-bar">
+    <div class="install-bar-text">
+      <span>📲</span>
+      <span>ثبّت التطبيق على موبايلك</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:5px;">
+      <button id="installNowBtn" class="install-now-btn" onclick="triggerInstallApp()">⬇ تنزيل التطبيق الآن</button>
+      <button class="install-close-btn" onclick="document.getElementById('installBar').classList.add('hidden')" title="إخفاء">✕</button>
+    </div>
+  </div>
+
+  <!-- INSTALL HELP MODAL (for iOS / browsers without auto prompt) -->
+  <div id="installModal" class="modal-backdrop" onclick="if(event.target===this) closeInstallModal()">
+    <div class="modal-box">
+      <div class="modal-head">
+        <span>📲 تثبيت التطبيق على الموبايل</span>
+        <button class="q-btn" onclick="closeInstallModal()">✕</button>
+      </div>
+      <div class="modal-body" id="installModalBody"></div>
+    </div>
+  </div>
 
   <!-- ADHAN PLAYING BANNER -->
   <div id="adhanBanner">
@@ -1008,7 +1147,7 @@
       <div class="pane quran-pane">
         <div class="pane-head">
           <span id="quranPaneTitle">القرآن الكريم</span>
-          <span style="font-size:0.66rem;opacity:0.8;">اضغط الآية للتلاوة</span>
+          <button class="tafsir-mini-btn" onclick="cycleQuranTheme()" title="تغيير ألوان صفحة القرآن">🎨 ألوان</button>
         </div>
         <div id="quranScroll" class="quran-scroll">
           <div style="text-align:center;padding:24px;color:#555;">جاري تحميل الصفحة...</div>
@@ -1731,11 +1870,46 @@ const PrayCalc = (() => {
    4. PRAYER UI, EXACT GPS & OFFLINE MUEZZINS
    ============================================================================ */
 const MUEZZINS = [
-  { id: 'makkah', name: 'أذان الحرم المكي (علي أحمد ملا)', url: 'https://www.islamcan.com/audio/adhan/azan2.mp3' },
-  { id: 'madinah', name: 'أذان المسجد النبوي الشريف', url: 'https://www.islamcan.com/audio/adhan/azan1.mp3' },
-  { id: 'abdulbasit', name: 'الشيخ عبد الباسط عبد الصمد', url: 'https://www.islamcan.com/audio/adhan/azan15.mp3' },
-  { id: 'afasy', name: 'الشيخ مشاري راشد العفاسي', url: 'https://www.islamcan.com/audio/adhan/azan10.mp3' },
-  { id: 'aqsa', name: 'أذان المسجد الأقصى المبارك', url: 'https://www.islamcan.com/audio/adhan/azan20.mp3' }
+  {
+    id: 'makkah',
+    name: 'أذان الحرم المكي الشريف',
+    urls: [
+      'https://cdn.aladhan.com/audio/adhans/a1.mp3',
+      'https://www.islamcan.com/audio/adhan/azan2.mp3'
+    ]
+  },
+  {
+    id: 'madinah',
+    name: 'أذان المسجد النبوي الشريف',
+    urls: [
+      'https://cdn.aladhan.com/audio/adhans/a2.mp3',
+      'https://www.islamcan.com/audio/adhan/azan1.mp3'
+    ]
+  },
+  {
+    id: 'afasy',
+    name: 'الشيخ مشاري راشد العفاسي',
+    urls: [
+      'https://cdn.aladhan.com/audio/adhans/a3.mp3',
+      'https://www.islamcan.com/audio/adhan/azan10.mp3'
+    ]
+  },
+  {
+    id: 'abdulbasit',
+    name: 'الشيخ عبد الباسط عبد الصمد',
+    urls: [
+      'https://cdn.aladhan.com/audio/adhans/a4.mp3',
+      'https://www.islamcan.com/audio/adhan/azan15.mp3'
+    ]
+  },
+  {
+    id: 'aqsa',
+    name: 'أذان المسجد الأقصى المبارك',
+    urls: [
+      'https://cdn.aladhan.com/audio/adhans/a9.mp3',
+      'https://www.islamcan.com/audio/adhan/azan20.mp3'
+    ]
+  }
 ];
 
 const PRAYER_NAMES = {
@@ -1925,7 +2099,7 @@ async function renderMuezzins() {
   let items = [...MUEZZINS];
   const customBlob = await dbGet('adhan', 'custom_local');
   if (customBlob) {
-    items.unshift({ id: 'custom_local', name: 'ملف الأذان الخاص بك (محفوظ محلياً)', url: null });
+    items.unshift({ id: 'custom_local', name: 'ملف الأذان الخاص بك (محفوظ محلياً)', urls: null });
   }
 
   let html = '';
@@ -1936,10 +2110,10 @@ async function renderMuezzins() {
       <div class="muezzin-item ${isSel ? 'selected' : ''}">
         <div class="muezzin-info" onclick="selectMuezzin('${m.id}')" style="cursor:pointer;">
           <div class="muezzin-name">${isSel ? '✓ ' : ''}${m.name}</div>
-          <div class="muezzin-status ${saved ? 'saved' : ''}">${saved ? '✓ محفوظ على جهازك (يعمل بدون إنترنت)' : 'غير محمّل بعد — اضغط تحميل لحفظه أوفلاين'}</div>
+          <div class="muezzin-status ${saved ? 'saved' : ''}">${saved ? '✓ محفوظ على جهازك (يعمل بدون إنترنت)' : 'اضغط تحميل لحفظه أوفلاين أو ▶ للاستماع'}</div>
         </div>
         <div style="display:flex;gap:4px;">
-          ${m.url ? `<button class="q-btn ${saved ? '' : 'gold'}" onclick="downloadMuezzin('${m.id}')">${saved ? '✓ محفوظ' : '⬇ تحميل'}</button>` : ''}
+          ${m.urls ? `<button class="q-btn ${saved ? '' : 'gold'}" onclick="downloadMuezzin('${m.id}')">${saved ? '✓ محفوظ' : '⬇ تحميل'}</button>` : ''}
           <button class="q-btn" onclick="playMuezzin('${m.id}', 'تجربة الأذان')">▶</button>
         </div>
       </div>`;
@@ -1955,20 +2129,23 @@ function selectMuezzin(id) {
 
 async function downloadMuezzin(id) {
   const m = MUEZZINS.find(x => x.id === id);
-  if (!m) return;
+  if (!m || !m.urls) return;
   showToast('جاري تحميل صوت المؤذن وحفظه على جهازك...');
-  try {
-    const res = await fetch(m.url);
-    if (!res.ok) throw new Error('HTTP ' + res.status);
-    const blob = await res.blob();
-    await dbPut('adhan', id, blob);
-    prayerState.selectedMuezzin = id;
-    savePrayerState();
-    renderMuezzins();
-    showToast('تم حفظ صوت المؤذن! سيعمل الآن بدون إنترنت ✓');
-  } catch (e) {
-    showToast('تعذر التحميل المباشر من الخادم. يمكنك اختيار ملف MP3 من جهازك عبر الزر بالأسفل.');
+  for (const u of m.urls) {
+    try {
+      const res = await fetch(u, { mode: 'cors' });
+      if (!res.ok) continue;
+      const blob = await res.blob();
+      if (blob.size < 5000) continue;
+      await dbPut('adhan', id, blob);
+      prayerState.selectedMuezzin = id;
+      savePrayerState();
+      renderMuezzins();
+      showToast('تم حفظ صوت المؤذن! سيعمل الآن بدون إنترنت ✓');
+      return;
+    } catch {}
   }
+  showToast('تعذر التحميل التلقائي بسبب قيود الشبكة. يمكنك تشغيله مباشرة بزر ▶ أو اختيار ملف MP3 من جهازك.');
 }
 
 async function uploadCustomAdhan(ev) {
@@ -1979,6 +2156,25 @@ async function uploadCustomAdhan(ev) {
   savePrayerState();
   renderMuezzins();
   showToast('تم حفظ ملف الأذان الخاص بك ويعمل بدون إنترنت ✓');
+}
+
+function playFallbackChime() {
+  try {
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const notes = [523.25, 659.25, 783.99, 659.25, 523.25];
+    notes.forEach((freq, i) => {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0.18, ctx.currentTime + i * 0.28);
+      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.28 + 0.45);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(ctx.currentTime + i * 0.28);
+      osc.stop(ctx.currentTime + i * 0.28 + 0.5);
+    });
+  } catch {}
 }
 
 async function playMuezzin(id, label = 'حان الآن موعد الأذان') {
@@ -1993,10 +2189,27 @@ async function playMuezzin(id, label = 'حان الآن موعد الأذان') 
   if (blob) {
     const objUrl = URL.createObjectURL(blob);
     adhanAudio.src = objUrl;
-    adhanAudio.play().catch(() => showToast('اضغط على الشاشة للسماح بتشغيل الصوت'));
-  } else if (mObj && mObj.url) {
-    adhanAudio.src = mObj.url;
-    adhanAudio.play().catch(() => showToast('حمّل صوت المؤذن أولاً ليعمل بدون إنترنت'));
+    adhanAudio.load();
+    adhanAudio.play().catch(() => { playFallbackChime(); showToast('اضغط على الشاشة للسماح بالصوت'); });
+    return;
+  }
+
+  if (mObj && mObj.urls) {
+    let idx = 0;
+    const tryNext = () => {
+      if (idx >= mObj.urls.length) {
+        playFallbackChime();
+        showToast('تعذر جلب الصوت من الإنترنت. شغّلنا نغمة تنبيه بديلة، ويمكنك رفع ملف MP3 من جهازك.');
+        return;
+      }
+      adhanAudio.src = mObj.urls[idx++];
+      adhanAudio.load();
+      adhanAudio.play().catch(() => tryNext());
+    };
+    adhanAudio.onerror = () => tryNext();
+    tryNext();
+  } else {
+    playFallbackChime();
   }
 }
 
@@ -2051,19 +2264,28 @@ function updateQiblaInfo() {
   document.getElementById('qiblaPointerGroup').setAttribute('transform', `rotate(${brng} 130 130)`);
 }
 
+let compassReceived = false;
+let compassListenerAttached = false;
+
+function getDirectionArabic(deg) {
+  const dirs = ['الشمال', 'الشمال الشرقي', 'الشرق', 'الجنوب الشرقي', 'الجنوب', 'الجنوب الغربي', 'الغرب', 'الشمال الغربي'];
+  return dirs[Math.round(deg / 45) % 8];
+}
+
 function handleOrientation(e) {
   let heading = null;
-  if (typeof e.webkitCompassHeading === 'number') {
+  if (typeof e.webkitCompassHeading === 'number' && !isNaN(e.webkitCompassHeading)) {
     heading = e.webkitCompassHeading;
-  } else if (typeof e.alpha === 'number') {
+  } else if (typeof e.alpha === 'number' && e.alpha !== null) {
     heading = (360 - e.alpha) % 360;
   }
   if (heading === null) return;
+  compassReceived = true;
   document.getElementById('compassDial').style.transform = `rotate(${-heading}deg)`;
 
   let diff = Math.abs(((qiblaBearing - heading + 540) % 360) - 180);
   const msg = document.getElementById('qiblaAlignedMsg');
-  if (diff <= 6) {
+  if (diff <= 7) {
     msg.textContent = '✓ أنت متجه نحو القبلة الشريفة تماماً';
     msg.style.color = '#4ade80';
   } else {
@@ -2074,17 +2296,33 @@ function handleOrientation(e) {
 
 function startCompass() {
   updateQiblaInfo();
+  compassReceived = false;
+  const attach = () => {
+    if (!compassListenerAttached) {
+      if ('ondeviceorientationabsolute' in window) {
+        window.addEventListener('deviceorientationabsolute', handleOrientation, true);
+      } else {
+        window.addEventListener('deviceorientation', handleOrientation, true);
+      }
+      compassListenerAttached = true;
+    }
+    showToast('تم تفعيل البوصلة — حرّك الهاتف أفقياً ✓');
+    setTimeout(() => {
+      if (!compassReceived) {
+        const dirAr = getDirectionArabic(qiblaBearing);
+        document.getElementById('qiblaAlignedMsg').textContent = `اتجاه القبلة من موقعك: ${qiblaBearing.toFixed(1)}° نحو ${dirAr} (حساس البوصلة غير متاح في هذا المتصفح/الجهاز)`;
+        document.getElementById('qiblaAlignedMsg').style.color = '#f3d478';
+      }
+    }, 1800);
+  };
+
   if (typeof DeviceOrientationEvent !== 'undefined' && typeof DeviceOrientationEvent.requestPermission === 'function') {
     DeviceOrientationEvent.requestPermission().then(res => {
-      if (res === 'granted') {
-        window.addEventListener('deviceorientation', handleOrientation, true);
-        showToast('تم تفعيل البوصلة ✓');
-      } else showToast('تم رفض إذن حساس البوصلة');
-    }).catch(() => showToast('تعذر تفعيل البوصلة'));
+      if (res === 'granted') attach();
+      else showToast('تم رفض إذن حساس البوصلة');
+    }).catch(() => attach());
   } else {
-    window.addEventListener('deviceorientationabsolute', handleOrientation, true);
-    window.addEventListener('deviceorientation', handleOrientation, true);
-    showToast('تم تفعيل حساس البوصلة ✓');
+    attach();
   }
 }
 
@@ -2122,6 +2360,7 @@ const AZKAR_DATA = {
     { title: "التهليل (عشر مرات أو مائة)", text: "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.", count: 10, note: "عشر مرات أو مائة مرة في اليوم؛ كانت له عدل عشر رقاب وكتبت له مائة حسنة وحرزاً من الشيطان (رواه البخاري ومسلم)" },
     { title: "سبحان الله وبحمده", text: "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ.", count: 100, note: "من قالها مائة مرة حين يصبح لم يأت أحد يوم القيامة بأفضل مما جاء به إلا أحد قال مثل ما قال أو زاد عليه (رواه مسلم)" },
     { title: "الاستغفار اليومي", text: "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ.", count: 100, note: "مائة مرة في اليوم (رواه البخاري ومسلم)" },
+    { title: "سؤال فتح اليوم وبركته", text: "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذَا الْيَوْمِ: فَتْحَهُ، وَنَصْرَهُ، وَنُورَهُ، وَبَرَكَتَهُ، وَهُدَاهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِيهِ وَشَرِّ مَا بَعْدَهُ.", count: 1, note: "رواه أبو داود وحسنه ابن باز — حصن المسلم" },
     { title: "الصلاة على النبي ﷺ", text: "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ.", count: 10, note: "من صلى عليّ حين يصبح عشراً أدركته شفاعتي يوم القيامة (رواه الطبراني وحسنه الألباني)" }
   ],
   evening: [
@@ -2145,6 +2384,7 @@ const AZKAR_DATA = {
     { title: "أمسينا على فطرة الإسلام", text: "أَمْسَيْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ حَنِيفاً مُسْلِماً وَمَا كَانَ مِنَ الْمُشْرِكِينَ.", count: 1, note: "رواه أحمد وابن السني — حصن المسلم" },
     { title: "التهليل", text: "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.", count: 10, note: "عشر مرات أو مرة عند الكسل (رواه النسائي وأحمد)" },
     { title: "سبحان الله وبحمده", text: "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ.", count: 100, note: "حُطت خطاياه وإن كانت مثل زبد البحر (رواه مسلم)" },
+    { title: "سؤال فتح الليلة وبركتها", text: "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذِهِ اللَّيْلَةِ: فَتْحَهَا، وَنَصْرَهَا، وَنُورَهَا، وَبَرَكَتَهَا، وَهُدَاهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِيهَا وَشَرِّ مَا بَعْدَهَا.", count: 1, note: "رواه أبو داود وحسنه ابن باز — حصن المسلم" },
     { title: "الصلاة على النبي ﷺ", text: "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ.", count: 10, note: "أدركته شفاعتي يوم القيامة (رواه الطبراني)" }
   ],
   afterPrayer: [
@@ -2317,7 +2557,82 @@ function addCustomDhikr() {
 /* ============================================================================
    8. BOOTSTRAP APPLICATION
    ============================================================================ */
+
+/* ============================================================================
+   PWA INSTALL NOW BUTTON & QURAN COLOR THEMES
+   ============================================================================ */
+let deferredInstallPrompt = null;
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredInstallPrompt = e;
+  const bar = document.getElementById('installBar');
+  if (bar) bar.classList.remove('hidden');
+});
+
+window.addEventListener('appinstalled', () => {
+  deferredInstallPrompt = null;
+  const bar = document.getElementById('installBar');
+  if (bar) bar.classList.add('hidden');
+  showToast('تم تثبيت التطبيق على موبايلك بنجاح ✓');
+});
+
+function closeInstallModal() {
+  document.getElementById('installModal').classList.remove('show');
+}
+
+async function triggerInstallApp() {
+  if (deferredInstallPrompt) {
+    deferredInstallPrompt.prompt();
+    const { outcome } = await deferredInstallPrompt.userChoice;
+    if (outcome === 'accepted') {
+      document.getElementById('installBar').classList.add('hidden');
+    }
+    deferredInstallPrompt = null;
+    return;
+  }
+  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+  const body = document.getElementById('installModalBody');
+  if (isIOS) {
+    body.innerHTML = `
+      <div class="source-item">
+        <strong>لتنزيل التطبيق على الآيفون (Safari):</strong>
+        1. اضغط على زر <b>المشاركة (⬆️)</b> أسفل الشاشة.<br/>
+        2. اختر <b>«إضافة إلى الشاشة الرئيسية» (Add to Home Screen)</b>.<br/>
+        3. اضغط <b>«إضافة»</b> وسيظهر التطبيق كأيقونة مستقلة على موبايلك.
+      </div>`;
+  } else {
+    body.innerHTML = `
+      <div class="source-item">
+        <strong>لتنزيل التطبيق على الأندرويد (Chrome):</strong>
+        1. اضغط على النقاط الثلاث <b>(⋮)</b> في أعلى المتصفح.<br/>
+        2. اختر <b>«تثبيت التطبيق»</b> أو <b>«الإضافة إلى الشاشة الرئيسية»</b>.<br/>
+        3. اضغط <b>«تثبيت»</b> وسيعمل كتطبيق كامل على موبايلك بدون إنترنت.
+      </div>`;
+  }
+  document.getElementById('installModal').classList.add('show');
+}
+
+const QURAN_THEME_NAMES = ['الذهبي الكلاسيكي', 'الزمردي الهادئ', 'الأزرق الملكي', 'الوردي الدافئ', 'الوضع الليلي'];
+let quranThemeIdx = parseInt(localStorage.getItem('quran_theme_idx') || '0', 10);
+
+function applyQuranTheme() {
+  const pane = document.querySelector('.quran-pane');
+  if (!pane) return;
+  pane.classList.remove('q-theme-1', 'q-theme-2', 'q-theme-3', 'q-theme-4');
+  if (quranThemeIdx > 0) pane.classList.add('q-theme-' + quranThemeIdx);
+}
+
+function cycleQuranTheme() {
+  quranThemeIdx = (quranThemeIdx + 1) % 5;
+  localStorage.setItem('quran_theme_idx', String(quranThemeIdx));
+  applyQuranTheme();
+  showToast('لون المصحف: ' + QURAN_THEME_NAMES[quranThemeIdx]);
+}
+
 window.addEventListener('DOMContentLoaded', () => {
+  applyQuranTheme();
+  if (window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone) { const b = document.getElementById('installBar'); if (b) b.classList.add('hidden'); }
   applyFontSizes();
   initSurahDropdown();
   loadQuranPage(currentPage);
