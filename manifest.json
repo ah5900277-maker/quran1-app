@@ -1,1 +1,22 @@
-{"name":"القرآن الكريم مع التفسير","short_name":"القرآن والتفسير","start_url":"./","display":"standalone","dir":"rtl","lang":"ar","background_color":"#17324d","theme_color":"#17324d","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
+{
+  "id": "./",
+  "name": "القرآن الكريم ومواقيت الصلاة والإقامة والأذان",
+  "short_name": "القرآن والأذان",
+  "description": "القرآن الكريم مع التفسير الميسر بالخرائط الذهنية، مواقيت الصلاة والإقامة الدقيقة حسب الدولة والمدينة والناحية والقرية، الأذان التلقائي وبوصلة القبلة والأذكار والتسبيح بدون إنترنت.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06221f",
+  "theme_color": "#0b3b36",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
